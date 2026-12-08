@@ -75,11 +75,11 @@
       ]
     },
     {
-      "name": "roster",
+      "name": "guild",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/tannerorourke/toolkit.git",
-        "path": "plugins/roster"
+        "path": "plugins/guild"
       },
       "description": "Practice packs a session or a delegate reads before it works: the experience rules every project passes, a design procedure with rules for five media, and four review lenses, routed by one skill.",
       "author": {
@@ -97,13 +97,13 @@
       ]
     },
     {
-      "name": "scribe",
+      "name": "squire",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/tannerorourke/toolkit.git",
-        "path": "plugins/scribe"
+        "path": "plugins/squire"
       },
-      "description": "Writing standards for code and prose: a code style with a comment budget, a content contract for draw.io diagrams, a voice picked by reader and purpose, and two hooks that check Python comments and markdown prose on every write.",
+      "description": "Writing standards for code, diagrams, and prose: a code style with a comment budget, a draw.io diagram contract, a voice picked by reader and purpose with its repair command, and two hooks that check Python comments and markdown prose on every write.",
       "author": {
         "name": "Tanner O'Rourke"
       },
@@ -125,7 +125,7 @@
         "url": "https://github.com/tannerorourke/toolkit.git",
         "path": "plugins/counsel"
       },
-      "description": "Thinking before building: work an open idea into an approved plan, stress-test a decision already on the table, run multi-source research to a cited report, and extract structure from a long document.",
+      "description": "Thinking before building: work an open idea into an approved plan, stress-test a decision already on the table, run tiered multi-source research to a cited report, and extract structure from a long document.",
       "author": {
         "name": "Tanner O'Rourke"
       },
@@ -141,13 +141,13 @@
       ]
     },
     {
-      "name": "smith",
+      "name": "smithy",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/tannerorourke/toolkit.git",
-        "path": "plugins/smith"
+        "path": "plugins/smithy"
       },
-      "description": "Authoring for Claude's own tools: write, validate and repair an Agent Skill, and reason an agent or multi-agent design through to an approved brief before building it.",
+      "description": "Authoring for Claude's own tools: write, validate and repair an Agent Skill, and reason an agent or multi-agent design through to an approved brief.",
       "author": {
         "name": "Tanner O'Rourke"
       },
@@ -162,11 +162,11 @@
       ]
     },
     {
-      "name": "operator",
+      "name": "odd-job",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/tannerorourke/toolkit.git",
-        "path": "plugins/operator"
+        "path": "plugins/odd-job"
       },
       "description": "Work that outlives a turn: launch a local command under a memory cap with an exit line, watch a job until it ends, and reach, set up and tear down a rented node over ssh.",
       "author": {
