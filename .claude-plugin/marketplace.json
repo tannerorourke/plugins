@@ -95,6 +95,93 @@
         "subagents",
         "workflow"
       ]
+    },
+    {
+      "name": "scribe",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tannerorourke/toolkit.git",
+        "path": "plugins/scribe"
+      },
+      "description": "Writing standards for code and prose: a code style with a comment budget, a content contract for draw.io diagrams, a voice picked by reader and purpose, and two hooks that check Python comments and markdown prose on every write.",
+      "author": {
+        "name": "Tanner O'Rourke"
+      },
+      "homepage": "https://github.com/tannerorourke/toolkit",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "writing",
+        "code-style",
+        "comments",
+        "diagrams",
+        "hooks"
+      ]
+    },
+    {
+      "name": "counsel",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tannerorourke/toolkit.git",
+        "path": "plugins/counsel"
+      },
+      "description": "Thinking before building: work an open idea into an approved plan, stress-test a decision already on the table, run multi-source research to a cited report, and extract structure from a long document.",
+      "author": {
+        "name": "Tanner O'Rourke"
+      },
+      "homepage": "https://github.com/tannerorourke/toolkit",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "planning",
+        "brainstorm",
+        "research",
+        "review",
+        "summarization"
+      ]
+    },
+    {
+      "name": "smith",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tannerorourke/toolkit.git",
+        "path": "plugins/smith"
+      },
+      "description": "Authoring for Claude's own tools: write, validate and repair an Agent Skill, and reason an agent or multi-agent design through to an approved brief before building it.",
+      "author": {
+        "name": "Tanner O'Rourke"
+      },
+      "homepage": "https://github.com/tannerorourke/toolkit",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "skills",
+        "agents",
+        "authoring",
+        "validation"
+      ]
+    },
+    {
+      "name": "operator",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tannerorourke/toolkit.git",
+        "path": "plugins/operator"
+      },
+      "description": "Work that outlives a turn: launch a local command under a memory cap with an exit line, watch a job until it ends, and reach, set up and tear down a rented node over ssh.",
+      "author": {
+        "name": "Tanner O'Rourke"
+      },
+      "homepage": "https://github.com/tannerorourke/toolkit",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "long-running",
+        "monitoring",
+        "ssh",
+        "tmux",
+        "wsl"
+      ]
     }
   ]
 }
